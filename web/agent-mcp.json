@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "atlaspay_commerce",
+  "front_man": "commerce_concierge",
+  "available": false,
+  "reason": "Static open agentic bundle hosted on Vercel."
+}
