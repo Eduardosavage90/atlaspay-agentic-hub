@@ -4,7 +4,7 @@ An open agentic website built on the **Open Agentic Web (MVP Spec v0.2)** standa
 
 ## Live Deployment & Verification
 - **Live Agentic Website:** https://atlaspay-agentic-hub.vercel.app
-- **GitHub Repository:** https://github/com/Eduardosavage90/atlaspay-agentic-hub
+- **GitHub Repository:** https://github.com/Eduardosavage90/atlaspay-agentic-hub
 - **Agent Manifest:** https://atlaspay-agentic-hub.vercel.app/agent-manifest.json
 - **Network Definition:** https://atlaspay-agentic-hub.vercel.app/atlaspay_commerce.network.json
 - **Well-Known Descriptor:** https://atlaspay-agentic-hub.vercel.app/.well-known/nsdeploy.json
