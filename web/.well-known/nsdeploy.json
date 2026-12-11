@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "atlaspay_commerce",
+      "front_man": "commerce_concierge",
+      "aliases": [
+        "atlaspay_commerce",
+        "commerce_concierge"
+      ],
+      "url": "atlaspay_commerce"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
