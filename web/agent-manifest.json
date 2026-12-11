@@ -1,0 +1,79 @@
+{
+  "brand": "AtlasPay Agentic Commerce Hub",
+  "networks": [
+    {
+      "name": "atlaspay_commerce",
+      "front_man": "commerce_concierge",
+      "hocon": "./atlaspay_commerce.network.json",
+      "description": "Discover hardware and DePIN products, quote international shipping and local currency totals (USD, EUR, AOA, BRL, NGN, GBP), and place confirmed orders.",
+      "tags": [
+        "agentified-website",
+        "commerce",
+        "logistics"
+      ],
+      "sample_queries": [
+        "What hardware kits are in stock and what do they cost in EUR?",
+        "Set currency to AOA and shipping zone to africa, then add 1 Edge Validator Node Kit.",
+        "Calculate total with shipping to Europe for 2 Air-Gapped Hardware Signers."
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Self-contained open agentic commerce hub with visitor-controlled BYOK."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "atlaspay_commerce",
+    "front_man": "commerce_concierge",
+    "available": false,
+    "reason": "Static open agentic bundle hosted on Vercel."
+  },
+  "theme": {
+    "primary": "#0ea5e9"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "atlaspay_commerce",
+        "front_man": "commerce_concierge",
+        "aliases": [
+          "atlaspay_commerce",
+          "commerce_concierge"
+        ],
+        "url": "atlaspay_commerce"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_commerce_state",
+      "set_preferences",
+      "add_to_cart",
+      "place_order"
+    ]
+  }
+}
