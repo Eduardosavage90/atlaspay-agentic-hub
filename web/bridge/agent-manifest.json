@@ -1,0 +1,10 @@
+{
+  "networks": [
+    {
+      "name": "atlaspay_commerce"
+    }
+  ],
+  "actions": {
+    "version": 1
+  }
+}
